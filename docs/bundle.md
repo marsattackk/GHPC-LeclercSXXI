@@ -178,6 +178,7 @@ SHA-256 of `Mods/LeclercSXXI/leclercsxxi` in each release zip. When a release ch
 | 0.2.1 | `1b9e8a91b64ccdddc2794e035e0c089294d2eaba2b2ac270d9aa50fd985486ea` |
 | 0.2.2 | `7a97a5fdd670663b19523032618a23ecf2bcd481db97af8f188a96ddce771772` |
 | 0.3.0 | `b23ccc841f324c59a229dbbb1203c5a83aee4e2c36cbdb211e9938e027a5e6c1` |
+| 0.3.1 | `b23ccc841f324c59a229dbbb1203c5a83aee4e2c36cbdb211e9938e027a5e6c1` |
 
 0.2.0 and 0.2.1 ship the same bundle file as 0.1.2, byte for byte (191,848,931 bytes). What changed in 0.2.0 is the DLL,
 which now also carries the five text tables, `dm_armour`, `vanilla_edits`, `material_roles`, `rig_map` and

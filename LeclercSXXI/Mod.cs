@@ -4,7 +4,7 @@ using MelonLoader;
 using MelonLoader.Utils;
 using UnityEngine;
 
-[assembly: MelonInfo(typeof(LeclercSXXI.LeclercSXXIMod), "Leclerc SXXI", "0.3.0", "marsattackk")]
+[assembly: MelonInfo(typeof(LeclercSXXI.LeclercSXXIMod), "Leclerc SXXI", "0.3.1", "marsattackk")]
 [assembly: MelonGame("Radian Simulations LLC", "GHPC")]
 [assembly: HarmonyDontPatchAll]   // off means off: nothing is patched until Enabled has been read
 

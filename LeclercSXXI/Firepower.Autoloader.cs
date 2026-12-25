@@ -233,7 +233,7 @@ namespace LeclercSXXI
 			if (cell == null) return;
 			_startPhase = _phase;
 			_goalPhase = _phase + (float)LoaderMotion.Advance(cell.Rank, _phase, _loadingRank);
-			_round = cell.Slot.GetComponentsInChildren<AmmoStoredVisual>().FirstOrDefault(visual => !visual.Hidden)?.transform;
+			_round = cell.Slot.GetComponentsInChildren<GHPC.Weaponry.AmmoStoredVisual>().FirstOrDefault(visual => !visual.Hidden)?.transform;
 			if (_round != null) _roundRest = _round.localPosition;
 			_running = true;
 		}

@@ -13,7 +13,7 @@ namespace LeclercSXXI
 	internal sealed class RestockPriority : MonoBehaviour
 	{
 		static readonly Func<LoadoutManager, bool> CrewAvailable =
-			Reflect.Property(typeof(LoadoutManager), "_crewAvailableForRestock")?.GetGetMethod(true) is MethodInfo getter
+			Reflect.Property(typeof(LoadoutManager), "CrewAvailableForRestock")?.GetGetMethod(true) is MethodInfo getter
 				? AccessTools.MethodDelegate<Func<LoadoutManager, bool>>(getter) : null;
 
 		Vehicle _vehicle;
